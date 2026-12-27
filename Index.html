@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>AyoubAI</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #202124;
+    }
+
+    .app {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    aside {
+      width: 250px;
+      padding: 25px 18px;
+      border-right: 1px solid #eeeeee;
+      background: #ffffff;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      margin-bottom: 35px;
+    }
+
+    .logo span {
+      color: #7657e8;
+    }
+
+    nav button {
+      display: block;
+      width: 100%;
+      padding: 13px;
+      margin-bottom: 7px;
+      border: none;
+      border-radius: 10px;
+      background: transparent;
+      text-align: left;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    nav button.active,
+    nav button:hover {
+      background: #f1edff;
+      color: #7657e8;
+    }
+
+    main {
+      flex: 1;
+      min-width: 0;
+      padding: 25px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eeeeee;
+      padding-bottom: 20px;
+    }
+
+    .status {
+      color: #777777;
+      font-size: 12px;
+    }
+
+    .welcome {
+      max-width: 700px;
+      margin: 110px auto 30px;
+      text-align: center;
+    }
+
+    .welcome h1 {
+      font-size: 36px;
+      margin-bottom: 12px;
+    }
+
+    .welcome p {
+      color: #777777;
+    }
+
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      max-width: 650px;
+      margin: 35px auto;
+    }
+
+    .tool {
+      padding: 20px;
+      border: 1px solid #eeeeee;
+      border-radius: 13px;
+      background: white;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .tool:hover {
+      border-color: #7657e8;
+    }
+
+    .tool strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .tool small {
+      color: #777777;
+    }
+
+    @media (max-width: 700px) {
+      aside {
+        width: 175px;
+        padding: 18px 10px;
+      }
+
+      main {
+        padding: 15px;
+      }
+
+      .welcome {
+        margin-top: 70px;
+      }
+
+      .welcome h1 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="app">
+    <aside>
+      <div class="logo">✦ <span>Ayoub</span>AI</div>
+
+      <nav>
+        <button class="active">◉ Chat</button>
+        <button>▧ Crear imágenes</button>
+        <button>▷ Crear vídeos</button>
+        <button>⇄ Traducir vídeos</button>
+        <button>◇ Memoria</button>
+        <button>⌘ Aplicaciones</button>
+        <button>✧ Planes</button>
+        <button>⚙ Ajustes</button>
+      </nav>
+    </aside>
+
+    <main>
+      <header>
+        <strong>AyoubAI</strong>
+        <span class="status">Tu asistente personal</span>
+      </header>
+
+      <section class="welcome">
+        <h1>¿Qué hacemos hoy?</h1>
+        <p>Tu espacio para pensar, aprender, crear y descubrir.</p>
+
+        <div class="tools">
+          <button class="tool">
+            <strong>◉ Chat</strong>
+            <small>Habla con AyoubAI</small>
+          </button>
+
+          <button class="tool">
+            <strong>▧ Imágenes</strong>
+            <small>Convierte ideas en imágenes</small>
+          </button>
+
+          <button class="tool">
+            <strong>▷ Vídeos</strong>
+            <small>Crea vídeos con IA</small>
+          </button>
+
+          <button class="tool">
+            <strong>⇄ Traductor de vídeos</strong>
+            <small>Traduce vídeos a otros idiomas</small>
+          </button>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
